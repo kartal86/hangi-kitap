@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+.next/
+
+# Environment / secrets
+.env
+*.env
+.history/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
